@@ -2,17 +2,11 @@
   "version": 1,
   "cycle": 1,
   "last": {
-    "file": "Mazoud_033.jpg",
-    "number": 33,
-    "date": "2026-11-29"
-  },
-  "pending": {
-    "date": "2026-12-02",
     "file": "Mazoud_034.jpg",
     "number": 34,
-    "cycle": 1,
-    "container_id": "17923537134494127"
+    "date": "2026-12-02"
   },
+  "pending": null,
   "history": [
     {
       "date": "2026-10-27",
@@ -343,6 +337,16 @@
       "container_id": "17923228806494127",
       "media_id": "18018431942993039",
       "published_at": "2026-11-29T17:42:46+04:00"
+    },
+    {
+      "date": "2026-12-02",
+      "file": "Mazoud_034.jpg",
+      "number": 34,
+      "cycle": 1,
+      "status": "published",
+      "container_id": "17923537134494127",
+      "media_id": "18157856878529129",
+      "published_at": "2026-12-02T09:04:52+04:00"
     }
   ]
 }
