@@ -6,7 +6,13 @@
     "number": 11,
     "date": "2026-12-31"
   },
-  "pending": null,
+  "pending": {
+    "date": "2027-01-01",
+    "file": "Mazoud_012.jpg",
+    "number": 12,
+    "cycle": 2,
+    "container_id": null
+  },
   "history": [
     {
       "date": "2026-10-27",
